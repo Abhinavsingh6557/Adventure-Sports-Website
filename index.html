@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience the thrill of adventure sports - Biking, Paragliding, and Surfing">
+    <title>Adventure Awaits - Explore Thrilling Sports</title>
+    <link rel="stylesheet" href="./style7.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-mountain"></i>
+                <span>Adventure</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#activities" class="nav-link">Activities</a></li>
+                <li><a href="#locations" class="nav-link">Locations</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button class="btn btn-login" onclick="openLogin()">Login</button>
+                <button class="btn btn-register" onclick="openRegister()">Register</button>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLogin()">&times;</span>
+            <h2><i class="fas fa-sign-in-alt"></i> Login</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn-submit">Login</button>
+                <p>Don't have an account? <a href="#" onclick="switchToRegister()">Register here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeRegister()">&times;</span>
+            <h2><i class="fas fa-user-plus"></i> Register</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-phone"></i>
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Confirm Password" required>
+                </div>
+                <button type="submit" class="btn-submit">Register</button>
+                <p>Already have an account? <a href="#" onclick="switchToLogin()">Login here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-video-wrapper">
+            <iframe 
+                src="https://www.youtube.com/embed/g3CCc42Q1sg?autoplay=1&mute=1&loop=1&playlist=g3CCc42Q1sg&controls=0&showinfo=0&rel=0&modestbranding=1&start=0&end=0" 
+                frameborder="0" 
+                allow="autoplay; encrypted-media; accelerometer; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <div class="hero-content-wrapper">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-fire"></i>
+                    <span>Welcome to Adventure</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Explore</span>
+                    <span class="title-line gradient-text">Adventure</span>
+                    <span class="title-line">Beyond Limits</span>
+                </h1>
+                <p class="hero-subtitle">Experience the thrill of extreme sports in the world's most breathtaking locations</p>
+                <div class="hero-buttons">
+                    <a href="#activities" class="btn hero-btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        <span>Start Adventure</span>
+                    </a>
+                    <a href="#about" class="btn hero-btn-secondary">
+                        <i class="fas fa-info-circle"></i>
+                        <span>Learn More</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 class="stat-number">10K+</h3>
+                        <p class="stat-label">Happy Adventures</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 class="stat-number">4.9/5</h3>
+                        <p class="stat-label">Average Rating</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 class="stat-number">15+</h3>
+                        <p class="stat-label">Locations Worldwide</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll-indicator">
+            <span>Explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <h2 class="section-heading">
+                <i class="fas fa-info-circle"></i> About Us
+            </h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Certified Instructors</h3>
+                    <p>All our activities are led by highly trained, certified professionals with years of experience.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Safety First</h3>
+                    <p>We prioritize your safety with top-quality equipment and comprehensive safety protocols.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Memorable Experiences</h3>
+                    <p>Create lasting memories with unforgettable adventures in stunning natural settings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities">
+        <div class="section-container">
+            <h2 class="secheading">Our Adventures</h2>
+            <p class="intro-text">
+                Welcome to the world of extreme sports and breathtaking adventures! Whether you're seeking the rush of mountain biking through challenging trails, the freedom of soaring through the skies with paragliding, or the thrill of conquering massive ocean waves, we have something for every adrenaline enthusiast.
+            </p>
+        </div>
+        
+        <!-- Biking Section -->
+        <div class="activity-section">
+            <div class="bg bg1">
+                <h2 class="desc">Biking</h2>
+            </div>
+            <div class="activity-details">
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>Duration</h4>
+                        <p>3-6 hours</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-users"></i>
+                        <h4>Difficulty</h4>
+                        <p>Beginner to Expert</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-dollar-sign"></i>
+                        <h4>Price</h4>
+                        <p>$120-$280</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-star"></i>
+                        <h4>Rating</h4>
+                        <p>4.8/5.0</p>
+                    </div>
+                </div>
+                <div class="activity-description">
+                    <h3><i class="fas fa-bicycle"></i> Mountain Biking</h3>
+                    <p>Mountain biking represents the perfect fusion of physical endurance, technical skill, and pure exhilaration. Navigate through rugged mountain trails, dense forests, and challenging terrains that test both your bike handling abilities and mental fortitude. From gentle beginner trails to expert-level technical descents, there's a path for every skill level.</p>
+                    <p>Our professionally guided mountain biking excursions take you through some of the world's most scenic landscapes. Feel the adrenaline surge as you descend winding trails, jump over obstacles, and race through forested paths.</p>
+                    <div class="activity-features">
+                        <span><i class="fas fa-check"></i> Professional Guide</span>
+                        <span><i class="fas fa-check"></i> Equipment Included</span>
+                        <span><i class="fas fa-check"></i> Safety Gear</span>
+                        <span><i class="fas fa-check"></i> Refreshments</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Paragliding Section -->
+        <div class="activity-section">
+            <div class="bg bg2">
+                <h2 class="desc">Paragliding</h2>
+            </div>
+            <div class="activity-details">
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>Duration</h4>
+                        <p>2-4 hours</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-users"></i>
+                        <h4>Difficulty</h4>
+                        <p>Intermediate</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-dollar-sign"></i>
+                        <h4>Price</h4>
+                        <p>$200-$350</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-star"></i>
+                        <h4>Rating</h4>
+                        <p>5.0/5.0</p>
+                    </div>
+                </div>
+                <div class="activity-description">
+                    <h3><i class="fas fa-parachute-box"></i> Paragliding Adventure</h3>
+                    <p>Experience the ultimate freedom as you soar like a bird high above the earth. Paragliding offers an unparalleled perspective of our planet—floating gently through the air currents, taking in panoramic views of mountains, valleys, and landscapes that extend to the horizon.</p>
+                    <p>Under the guidance of certified instructors, you'll launch from scenic mountain peaks and learn to catch thermal updrafts. The feeling of weightlessness, the silence broken only by the wind, and the breathtaking 360-degree views create an experience that's both meditative and electrifying.</p>
+                    <div class="activity-features">
+                        <span><i class="fas fa-check"></i> Certified Instructor</span>
+                        <span><i class="fas fa-check"></i> GoPro Recording</span>
+                        <span><i class="fas fa-check"></i> Insurance Included</span>
+                        <span><i class="fas fa-check"></i> Photos & Videos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Surfing Section -->
+        <div class="activity-section">
+            <div class="bg bg3">
+                <h2 class="desc">Surfing</h2>
+            </div>
+            <div class="activity-details">
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>Duration</h4>
+                        <p>2-5 hours</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-users"></i>
+                        <h4>Difficulty</h4>
+                        <p>Beginner to Advanced</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-dollar-sign"></i>
+                        <h4>Price</h4>
+                        <p>$80-$250</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-star"></i>
+                        <h4>Rating</h4>
+                        <p>4.9/5.0</p>
+                    </div>
+                </div>
+                <div class="activity-description">
+                    <h3><i class="fas fa-water"></i> Surfing Experience</h3>
+                    <p>Ride the power of the ocean on a surfboard! Surfing is more than a sport—it's a dance with the waves, a test of balance, timing, and courage. From gentle rolling waves perfect for beginners to massive barrels that challenge even the most experienced surfers, every wave offers a unique opportunity to connect with the ocean's immense energy.</p>
+                    <p>Our surfing programs take place at pristine beaches with consistent swells and crystal-clear waters. Learn to read the ocean, master the art of paddling, popping up on the board, and riding the perfect wave.</p>
+                    <div class="activity-features">
+                        <span><i class="fas fa-check"></i> Expert Instructor</span>
+                        <span><i class="fas fa-check"></i> Surfboard & Wetsuit</span>
+                        <span><i class="fas fa-check"></i> Theory & Practice</span>
+                        <span><i class="fas fa-check"></i> Video Analysis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="locations" class="locations-section">
+        <div class="section-container">
+            <h2 class="section-heading">
+                <i class="fas fa-map-marker-alt"></i> Our Locations
+            </h2>
+            <div class="locations-grid">
+                <div class="location-card">
+                    <i class="fas fa-mountain"></i>
+                    <h3>Mountain Trails</h3>
+                    <p><i class="fas fa-map-pin"></i> Alpine Region, Switzerland</p>
+                    <p><i class="fas fa-clock"></i> Open: 8 AM - 6 PM</p>
+                    <a href="#" class="location-btn">View Details</a>
+                </div>
+                <div class="location-card">
+                    <i class="fas fa-cloud-sun"></i>
+                    <h3>Sky High Adventures</h3>
+                    <p><i class="fas fa-map-pin"></i> Interlaken, Switzerland</p>
+                    <p><i class="fas fa-clock"></i> Open: 9 AM - 5 PM</p>
+                    <a href="#" class="location-btn">View Details</a>
+                </div>
+                <div class="location-card">
+                    <i class="fas fa-water"></i>
+                    <h3>Coastal Paradise</h3>
+                    <p><i class="fas fa-map-pin"></i> Malibu Beach, California</p>
+                    <p><i class="fas fa-clock"></i> Open: 7 AM - 7 PM</p>
+                    <a href="#" class="location-btn">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <h2 class="section-heading">
+                <i class="fas fa-envelope"></i> Get In Touch
+            </h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@adventure.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Adventure Street, Outdoor City, OC 12345</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Adventure. All rights reserved.</p>
+            <p>Made with <i class="fas fa-heart"></i> for adventure enthusiasts</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
